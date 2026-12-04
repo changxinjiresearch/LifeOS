@@ -4,7 +4,7 @@
     "name": "NextPlan",
     "architecture": "conversation-event-layer-central-state",
     "canonical_store": "changxinjiresearch/LifeOS",
-    "last_updated": "2026-12-03T21:07:40Z",
+    "last_updated": "2026-12-04T10:46:10Z",
     "client_sync": {
       "status": "confirmed",
       "confirmed_at": "2026-09-10T21:58:37+09:30"
@@ -31,7 +31,7 @@
       "version": 1,
       "mode": "append-only-event-files",
       "inbox": "events/inbox",
-      "builder": "engine/build_state_v3.py",
+      "builder": "engine/build_state_v2.py",
       "processed_event_ids": [
         "evt-20260910T170426Z-task-created-ad83839a",
         "evt-20260910T172100Z-delete-backend-test-create",
@@ -196,6 +196,7 @@
         "evt-20261201-automation-daily",
         "evt-20261202-automation-daily",
         "evt-20261203-automation-daily",
+        "evt-20261204-automation-daily",
         "evt-nextplan-gh-issue-10",
         "evt-nextplan-gh-issue-12",
         "evt-nextplan-gh-issue-14",
@@ -207,8 +208,8 @@
         "evt-nextplan-gh-issue-7",
         "evt-nextplan-gh-issue-8"
       ],
-      "processed_count": 173,
-      "last_build_at": "2026-12-04T07:51:20Z",
+      "processed_count": 174,
+      "last_build_at": "2026-12-04T10:46:10Z",
       "last_applied": [],
       "status": "ready"
     }
@@ -713,6 +714,17 @@
     }
   ],
   "events": [
+    {
+      "id": "evt-20261204-automation-daily",
+      "at": "2026-12-04T10:46:10Z",
+      "project_id": "project-item-daed6c",
+      "type": "automation_snapshot_refreshed",
+      "summary": "Daily automation evaluation: 6 finding(s).",
+      "source": {
+        "kind": "automation",
+        "via": "github-actions-daily"
+      }
+    },
     {
       "id": "evt-20261203-automation-daily",
       "at": "2026-12-03T21:07:40Z",
@@ -2802,7 +2814,7 @@
     }
   ],
   "automation_meta": {
-    "last_run_at": "2026-12-03T21:07:40+00:00",
+    "last_run_at": "2026-12-04T10:46:10+00:00",
     "finding_count": 6,
     "automation_version": "1.0"
   },
